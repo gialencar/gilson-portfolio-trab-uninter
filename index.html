@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GilsonOS v1.0 - Terminal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="crt-overlay"></div>
+    <header>
+        <nav>
+            <div class="prompt-nav">root@gilson-pc:~$ ./iniciar_navegacao</div>
+            <ul>
+                <li><a href="#sobre">[1] ./sobre_mim.sh</a></li>
+                <li><a href="#formacao">[2] ./formacao.sh</a></li>
+                <li><a href="#portfolio">[3] ./portfolio.sh</a></li>
+                <li><a href="#contato">[4] ./contato.sh</a></li>
+            </ul>
+            <button id="theme-toggle">> ALTERNAR_MONITOR (VERDE/AMBAR)</button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="sobre" class="section">
+            <div class="container">
+                <h1 class="typing">Gilson de Alencar Pinheiro_</h1>
+                <h2><span class="prompt">></span> Estudante de Engenharia de Software</h2>
+                <div class="terminal-box">
+                    <p>Carregando perfil pessoal... [OK]</p>
+                    <p>Desenvolvedor em treinamento, cursando Engenharia de Software e atuando como estagiário.
+                        Acostumado a debugar código e tentar entender o que deu errado na compilação.</p>
+                    <p>Em background, os processos ativos incluem tocar guitarra, fazer runs nostálgicas de Chrono
+                        Trigger e raids no Final Fantasy XIV. Trilha sonora do sistema geralmente configurada para
+                        álbuns clássicos do Fall Out Boy.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="formacao" class="section">
+            <div class="container">
+                <h2 class="typing">Formação e Status_</h2>
+                <div class="terminal-box">
+                    <h3><span class="prompt">></span> Ensino_Superior.exe</h3>
+                    <p><strong>[Curso]:</strong> Engenharia de Software</p>
+                    <p><strong>[Status]:</strong> Cursando (2º Ano)</p>
+                    <br>
+                    <h3><span class="prompt">></span> Experiencia_Profissional.exe</h3>
+                    <p><strong>[Cargo]:</strong> Estagiário</p>
+                    <p><strong>[Atribuições]:</strong> Desenvolvimento e manutenção de sistemas, sobrevivência no
+                        ambiente de produção.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio" class="section">
+            <div class="container">
+                <h2 class="typing">Diretório: /projetos/_</h2>
+                <p>Listando arquivos do portfólio...</p>
+                <div class="terminal-box">
+                    <h3><span class="prompt">></span> Yapta</h3>
+                    <p>Yet Another Pomodoro Timer App. Pomodoro Timer minimalista e configurável em Next.js 14 (App
+                        Router) + TypeScript, com estado global (Zustand) e UI com design glassmorphism em
+                        Tailwind/Radix.</p>
+                    <a href="https://github.com/gialencar/yapta" target="_blank" rel="noopener noreferrer">[LINK]</a>
+                </div>
+                <div class="terminal-box">
+                    <h3><span class="prompt">></span> Open Source — create-expo-stack (PR #120)</h3>
+                    <p>
+                        Contribuição em open source: corrigi uma inconsistência de tipagem TypeScript no template de
+                        Drawer Navigator
+                        (RootStackParamList), que causava erro ao gerar um projeto novo com Drawer Navigation. Também
+                        adicionei changeset
+                        para versionamento do patch.
+                    </p>
+                    <a href="https://github.com/roninoss/create-expo-stack/pull/120" target="_blank"
+                        rel="noopener noreferrer">
+                        [LINK]
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="section">
+            <div class="container">
+                <h2 class="typing">Estabelecer Conexão (Contato)_</h2>
+                <div class="terminal-box">
+                    <p>Preencha os parâmetros abaixo para enviar um pacote de dados (mensagem):</p>
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label for="nome">Parâmetro --nome:</label>
+                            <input type="text" id="nome" name="nome" placeholder="Digite seu nome">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Parâmetro --email:</label>
+                            <input type="email" id="email" name="email" placeholder="usuario@host.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="mensagem">Payload --mensagem:</label>
+                            <textarea id="mensagem" name="mensagem" rows="5"
+                                placeholder="Insira o texto da mensagem..."></textarea>
+                        </div>
+                        <button type="submit">> EXECUTAR ENVIO</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>root@gilson-pc:~$ exit</p>
+        <p>Sistema encerrado. &copy; 2026 Gilson de Alencar Pinheiro.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
